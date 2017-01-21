@@ -33,7 +33,7 @@ _To visit a room as a guest with direct invitation:_
 
 ***
 
-_To browse available rooms without direct invitation: _
+_To browse available rooms without direct invitation:_
 
 1. I go to the website, an introductory page shows me what the project is about
 2. I navigate to a listings page which shows all current available rooms
