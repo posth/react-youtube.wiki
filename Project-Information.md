@@ -24,12 +24,21 @@ _To create a room and its functionality_:
 
 ***
 
-_To visit a room as a guest:_
+_To visit a room as a guest with direct invitation:_
 
 1. I receive a link from a creator that brings me directly to the dynamic room page
 2. If it is public, I directly get access, otherwise the creator has to provide me with a password which will prompt on loading of the page
 3. Once inside, the playlist will begin at video #1, but will not auto-play (please)
 4.  I can add a YouTube link, which will queue the video at the end of the playlist
+
+***
+
+_To browse available rooms without direct invitation: _
+
+1. I go to the website, an introductory page shows me what the project is about
+2. I navigate to a listings page which shows all current available rooms
+3. Only public rooms are available for me to see
+4. I click on one and it shows me the room page, where I can listen to the playlist and add videos 
 
 
 
