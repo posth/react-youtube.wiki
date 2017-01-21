@@ -16,8 +16,8 @@ _To create a room and its functionality_:
 1. I go to the website, an introductory page shows me what the project is about
 2. I navigate to a listings page which shows all current available rooms
 3. I want to create a room, I click a button to create a room which prompts me for a name of the room and if I want to make it public or private
-      a.  If the room is public, it goes ahead and creates the room, which also adds it to the listings page
-      b.  If the room is private, it adds it to the listings page with a lock icon
+      *  If the room is public, it goes ahead and creates the room, which also adds it to the listings page
+      *  If the room is private, it adds it to the listings page with a lock icon
 4.  Inside the room page, on the left side is a sidebar that will hold the lists of YouTube videos of the playlist - I can select one to have it play
 5.  In the center of the page is the frame of the video which will play, below I can navigate next and back.
 6.  There should also be a section where a user can add videos via YouTube link, which if they are, will be queued to the add of the playlist and added to the left sidebar list as well
